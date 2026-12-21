@@ -13,7 +13,7 @@ RUN microdnf install -y python3 && \
 
 ENV DOCROOT=/app
 
-COPY -Rf src/ ./ 
+COPY src/ ./ 
 
 EXPOSE 8080
 
