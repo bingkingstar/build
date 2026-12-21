@@ -12,7 +12,9 @@ RUN microdnf install -y python3 && \
     echo "Hello container!" > /app/index.html
 
 ENV DOCROOT=/app
+
 ONBUILD COPY src/ ${DOCROOT}
+
 EXPOSE 8080
 
 USER 1001
